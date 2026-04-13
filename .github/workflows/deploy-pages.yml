@@ -19,9 +19,7 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v4
       - name: Build with Jekyll
-        uses: actions/build-page@v3
-        with:
-          subdirectory: .
+        uses: actions/build-page@v4
       - name: Deploy to Pages
         id: deployment
         uses: actions/deploy-pages@v4
